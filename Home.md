@@ -1,0 +1,33 @@
+# Enhancify Wiki
+With Enhancify, Spotify users can transform their listening experience. With the help of [Spicetify](https://spicetify.app), a platform for customizing the Spotify client, Ehancify offers users an exciting Now Playing page and the ability to customize playlists. In the Now Playing page, users can view musical characteristics of the currently playing song, get song recommendations, and explore their listening history. The Playlist Manager feature allows users to change the order of tracks in user owned playlists based on song metrics and save/load a preset ordering with any name.
+
+***
+
+The pages below help you in installing Enhancify, using it, and troubleshooting common problems.
+
+Each page name contains a date (`mm-dd-yyyy`) next to it that indicates when it was last edited.
+
+***
+
+* **Pages with ❌ next to them have yet to be written.**
+* **Pages with 🚧 next to them are under construction/revision.**
+* **Pages with ✅ next to them can be considered complete.**
+
+***
+
+# Installing Enhancify
+
+1. ❌ Step-by-step instructions for Windows
+2. ❌ Step-by-step instructions for Mac/Linux.
+
+# Using Enhancify
+
+1. ❌ Now Playing
+2. ❌ Playlist Manager
+
+# Troubleshooting Common Problems
+
+No problems/solutions yet
+
+
+
