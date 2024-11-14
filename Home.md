@@ -17,8 +17,8 @@ Each page name contains a date (`mm-dd-yyyy`) next to it that indicates when it 
 
 # Installing Enhancify
 
-## `11-14-2024` [Windows](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Installing-Enhancify-Windows) ✅
-## Mac/Linux ❌
+1. `11-14-2024` [Windows](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Installing-Enhancify-Windows) ✅
+2. Mac/Linux ❌
 
 # Using Enhancify
 
