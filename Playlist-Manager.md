@@ -15,4 +15,8 @@ The Playlist Manager's UI elements are injected straight into any playlist page 
 
 ## Dynamic Reordering
 
+Upon opening the sorting dropdown on the top right of the playlist page, you will notice that there are many more options to sort by than before. 
+
+![image](https://github.com/user-attachments/assets/0505ce86-aa41-4ccc-aad5-05fe53792a25) * Hello
+
 ## Preset Creation & Management
