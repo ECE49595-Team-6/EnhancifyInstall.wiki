@@ -16,6 +16,9 @@ This guide details use of Enhancify's Playlist Manager feature. The Playlist Man
 
 The Playlist Manager's UI elements are injected straight into any playlist page that is opened by the user and is owned by the user. The UI elements can be seen in the red box above, these will always appear on the top right of a playlist page. 
 
+## Injected UI Metrics for Playlist Table 🚧
+Feature is under development. 🚧
+
 ## Dynamic Reordering
 
 Upon opening the sorting dropdown on the top right of the playlist page, you will notice that there are many more options to sort by than before. 
