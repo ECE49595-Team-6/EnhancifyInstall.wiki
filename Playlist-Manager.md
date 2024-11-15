@@ -34,19 +34,19 @@ Clicking on any one of these options will instantly sort your entire playlist by
 
 ## Preset Creation & Management
 
-![image](https://github.com/user-attachments/assets/9aaccdad-67f2-4ecc-81f2-207a22df1a7a)
-
 ### To Create a Preset:
-1. Simply sort your playlist however you would like.
-2. Enter in a name into the "Preset Name" input text box as seen in the picture above. 
+1. Simply sort your playlist using the custom sorting options, physically moving songs, however you would like.
+2. Enter in a name into the "Preset Name" input text box as seen below. 
 3. Click the "Save Preset" button.
 
-![image](https://github.com/user-attachments/assets/b29e2b69-3280-4771-a4eb-25f798273a67)
+![image](https://github.com/user-attachments/assets/9aaccdad-67f2-4ecc-81f2-207a22df1a7a)
 
 ### To Load a Preset:
-1. Simply click into the "Preset Name" input text box, and a dropdown with all of your saved presets will appear for you to select from as seen above.
+1. Simply click into the "Preset Name" input text box, and a dropdown with all of your saved presets will appear for you to select from as seen below.
 2. Click on one of the dropdown options (one of your saved presets).
 3. Click the "Load Preset" button.
+
+![image](https://github.com/user-attachments/assets/b29e2b69-3280-4771-a4eb-25f798273a67)
 
 ### To Update/Manage a Preset:
 1. First load the preset that you want to update. (follow the steps above).
