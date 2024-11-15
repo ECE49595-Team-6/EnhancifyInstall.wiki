@@ -17,7 +17,7 @@ The Playlist Manager's UI elements are injected straight into any playlist page 
 
 Upon opening the sorting dropdown on the top right of the playlist page, you will notice that there are many more options to sort by than before. 
 
-![image](https://github.com/user-attachments/assets/0505ce86-aa41-4ccc-aad5-05fe53792a25) > Hi
+![image](https://github.com/user-attachments/assets/0505ce86-aa41-4ccc-aad5-05fe53792a25)
 
 Meaning of song metrics: 
 * **`Acousticness`**: A confidence measure from 0 to 100 of whether the track is acoustic. 100 represents high confidence the track is acoustic. 
@@ -29,5 +29,7 @@ Meaning of song metrics:
 * **`Speechiness`**: Speechiness detects the presence of spoken words in a track. The more exclusively speech-like the recording (e.g. talk show, audio book, poetry), the closer to 1.0 the attribute value. 
 * **`Tempo`**: The overall estimated tempo of a track in beats per minute (BPM). In musical terminology, tempo is the speed or pace of a given piece and derives directly from the average beat duration. 
 * **`Valence`**: A measure from 0.0 to 1.0 describing the musical positiveness conveyed by a track. Tracks with high valence sound more positive (e.g. happy, cheerful, euphoric), while tracks with low valence sound more negative (e.g. sad, depressed, angry).
+
+
 
 ## Preset Creation & Management
