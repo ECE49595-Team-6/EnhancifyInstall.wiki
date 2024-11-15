@@ -27,7 +27,11 @@ Each page name contains a date (`mm-dd-yyyy`) next to it that indicates when it 
 
 # Troubleshooting Common Problems
 
-No problems/solutions yet
+No common problems/solutions yet!
+
+If you are facing any issues regarding the installation and/or the features of Enhancify, please do not hesitate to create and submit an [Issue](https://github.com/ECE49595-Team-6/EnhancifyInstall/issues) in our GitHub repository. Ensure that you provide a title and as comprehensive as a description as you can manage to help us speedily resolve it. 
+
+Thank You!
 
 
 
