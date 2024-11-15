@@ -9,7 +9,10 @@ This guide details use of Enhancify's Playlist Manager feature. The Playlist Man
 * [Preset Creation & Management](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager#preset-creation--management)
 
 ## Injected UI
+
+<p align="center">
 ![image](https://github.com/user-attachments/assets/30f9dee9-0c9e-4293-9ffe-ccc2b804e452)
+</p>
 
 The Playlist Manager's UI elements are injected straight into any playlist page that is opened by the user and is owned by the user. The UI elements can be seen in the red box above, these will always appear on the top right of a playlist page. 
 
@@ -17,7 +20,9 @@ The Playlist Manager's UI elements are injected straight into any playlist page 
 
 Upon opening the sorting dropdown on the top right of the playlist page, you will notice that there are many more options to sort by than before. 
 
+<p align="center">
 ![image](https://github.com/user-attachments/assets/0505ce86-aa41-4ccc-aad5-05fe53792a25)
+</p>
 
 Custom Sortable Song Metrics: 
 * **`Acousticness`**: A confidence measure from 0 to 100 of whether the track is acoustic. 100 represents high confidence the track is acoustic. 
@@ -39,14 +44,18 @@ Clicking on any one of these options will instantly sort your entire playlist by
 2. Enter in a name into the "Preset Name" input text box as seen below. 
 3. Click the "Save Preset" button.
 
+<p align="center">
 ![image](https://github.com/user-attachments/assets/9aaccdad-67f2-4ecc-81f2-207a22df1a7a)
+</p>
 
 ### To Load a Preset:
 1. Simply click into the "Preset Name" input text box, and a dropdown with all of your saved presets will appear for you to select from as seen below.
 2. Click on one of the dropdown options (one of your saved presets).
 3. Click the "Load Preset" button.
 
+<p align="center">
 ![image](https://github.com/user-attachments/assets/b29e2b69-3280-4771-a4eb-25f798273a67)
+</p>
 
 ### To Update/Manage a Preset:
 1. First load the preset that you want to update. (follow the steps above).
