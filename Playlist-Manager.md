@@ -11,7 +11,7 @@ This guide details use of Enhancify's Playlist Manager feature. The Playlist Man
 ## Injected UI
 
 <p align="center">
-![image](https://github.com/user-attachments/assets/30f9dee9-0c9e-4293-9ffe-ccc2b804e452)
+  <img src=https://github.com/user-attachments/assets/30f9dee9-0c9e-4293-9ffe-ccc2b804e452></img>
 </p>
 
 The Playlist Manager's UI elements are injected straight into any playlist page that is opened by the user and is owned by the user. The UI elements can be seen in the red box above, these will always appear on the top right of a playlist page. 
@@ -21,7 +21,7 @@ The Playlist Manager's UI elements are injected straight into any playlist page 
 Upon opening the sorting dropdown on the top right of the playlist page, you will notice that there are many more options to sort by than before. 
 
 <p align="center">
-![image](https://github.com/user-attachments/assets/0505ce86-aa41-4ccc-aad5-05fe53792a25)
+  <img src=https://github.com/user-attachments/assets/b850be72-1030-43d5-ab72-9457e476b4b9></img>
 </p>
 
 Custom Sortable Song Metrics: 
@@ -45,7 +45,7 @@ Clicking on any one of these options will instantly sort your entire playlist by
 3. Click the "Save Preset" button.
 
 <p align="center">
-![image](https://github.com/user-attachments/assets/9aaccdad-67f2-4ecc-81f2-207a22df1a7a)
+<img src=https://github.com/user-attachments/assets/9aaccdad-67f2-4ecc-81f2-207a22df1a7a></img>
 </p>
 
 ### To Load a Preset:
@@ -54,7 +54,7 @@ Clicking on any one of these options will instantly sort your entire playlist by
 3. Click the "Load Preset" button.
 
 <p align="center">
-![image](https://github.com/user-attachments/assets/b29e2b69-3280-4771-a4eb-25f798273a67)
+<img src=https://github.com/user-attachments/assets/b29e2b69-3280-4771-a4eb-25f798273a67></img>
 </p>
 
 ### To Update/Manage a Preset:
