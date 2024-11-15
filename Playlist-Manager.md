@@ -6,7 +6,7 @@ This guide details use of Enhancify's Playlist Manager feature. The Playlist Man
 # Playlist Manager Features
 * [Injected UI](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager/#injected-ui)
 * [Dynamic Reordering](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager/#dynamic-reordering)
-* [Preset Creation & Management](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager/#injected-ui)
+* [Preset Creation & Management](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager#preset-creation--management)
 
 ## Injected UI
 ![image](https://github.com/user-attachments/assets/30f9dee9-0c9e-4293-9ffe-ccc2b804e452)
