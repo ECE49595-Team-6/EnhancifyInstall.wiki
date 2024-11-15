@@ -19,7 +19,7 @@ Upon opening the sorting dropdown on the top right of the playlist page, you wil
 
 ![image](https://github.com/user-attachments/assets/0505ce86-aa41-4ccc-aad5-05fe53792a25)
 
-Meaning of song metrics: 
+Sortable Song Metrics: 
 * **`Acousticness`**: A confidence measure from 0 to 100 of whether the track is acoustic. 100 represents high confidence the track is acoustic. 
 * **`Danceability`**: Danceability describes how suitable a track is for dancing based on a combination of musical elements including tempo, rhythm stability, beat strength, and overall regularity. A value of 0 is least danceable and 100 is most danceable. 
 * **`Energy`**: Energy is a measure from 0 to 100 and represents a perceptual measure of intensity and activity. Typically, energetic tracks feel fast, loud, and noisy. 
