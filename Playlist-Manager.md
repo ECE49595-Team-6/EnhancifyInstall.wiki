@@ -16,9 +16,6 @@ This guide details use of Enhancify's Playlist Manager feature. The Playlist Man
 
 The Playlist Manager's UI elements are injected straight into any playlist page that is opened by the user and is owned by the user. The UI elements can be seen in the red box above, these will always appear on the top right of a playlist page. 
 
-### Injected UI Metrics for Playlist Table 🚧
-This feature is under development. 
-
 ## Dynamic Reordering
 
 Upon opening the sorting dropdown on the top right of the playlist page, you will notice that there are many more options to sort by than before. 
@@ -39,6 +36,11 @@ Custom Sortable Song Metrics:
 * **`Valence`**: A measure from 0.0 to 1.0 describing the musical positiveness conveyed by a track. Tracks with high valence sound more positive (e.g. happy, cheerful, euphoric), while tracks with low valence sound more negative (e.g. sad, depressed, angry).
 
 Clicking on any one of these options will instantly sort your entire playlist by that metric. 
+
+### Injected UI Metrics for Playlist Table 🚧
+This feature adds another column to the playlist table, to the right of the track duration column, displaying the metric values for each track based on which custom sorting metric was selected by the user.
+
+This feature is under development. 
 
 ## Preset Creation & Management
 
