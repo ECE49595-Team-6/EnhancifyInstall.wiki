@@ -21,7 +21,7 @@
    
 9. All done! If the Enhancify tab does not appear on the top-left navigation bar, close the Spotify desktop app and reopen it.
 
-## Mac
+## Mac/Linux
 
 1. Make sure you have downloaded the Spotify desktop app directly from the Spotify website.
 2. Go to the latest release on our GitHub and download the asset labeled "Source code (zip)".
