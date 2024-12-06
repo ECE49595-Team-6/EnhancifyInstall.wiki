@@ -22,8 +22,8 @@ Each page name contains a date (`mm-dd-yyyy`) next to it that indicates when it 
 
 # Using Enhancify
 
-1. `11-14-2024` [Now Playing](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Now-Playing) 🚧
-2. `11-15-2024` [Playlist Manager](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager) 🚧
+1. `11-14-2024` [Now Playing](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Now-Playing) ✅
+2. `11-15-2024` [Playlist Manager](https://github.com/ECE49595-Team-6/EnhancifyInstall/wiki/Playlist-Manager) ✅
 
 # Troubleshooting Common Problems
 
